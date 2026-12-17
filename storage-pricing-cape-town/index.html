@@ -186,10 +186,9 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   <header style="background: #0e4c9c; color: #ffffff;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); height: clamp(64px, 6vw, 84px); display: flex; align-items: center; gap: 12px;">
       <a href="../#top" style="display: block; flex: none;"><img src="../assets/images/storage-guys-logo.png" alt="Storage Guys, storage without the stress" style="height: clamp(34px, 3.2vw, 44px); width: auto; display: block;"></a>
-      <nav aria-label="Main" style="width: clamp(0px, calc((100vw - 1000px) * 10), 620px); margin-left: clamp(0px, calc((100vw - 1000px) * 10), 16px); height: 44px; overflow: hidden; display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 600; white-space: nowrap;">
+      <nav class="sg-nav-legacy" aria-label="Main" style="width: clamp(0px, calc((100vw - 1000px) * 10), 620px); margin-left: clamp(0px, calc((100vw - 1000px) * 10), 16px); height: 44px; overflow: hidden; display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 600; white-space: nowrap;">
         <a href="./" aria-current="page" style="color: #ffffff; text-decoration: none;">Sizes and prices</a>
-        <a href="../#collection" style="color: #ffffff; text-decoration: none;">Free collection</a>
-        <a href="../#security" style="color: #ffffff; text-decoration: none;">Security</a>
+        <div class="sg-dd sg-dd--plain"><button type="button" aria-expanded="false" aria-controls="dd-storage">Storage<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="sg-dd__panel" id="dd-storage"><a href="../self-storage-units-cape-town/">Self storage units<small>Spare Rooms, Medium and Large Units</small></a></div></div>
         <a href="../#reviews" style="color: #ffffff; text-decoration: none;">Reviews</a>
         <a href="../about-us/storage-cape-town-faq/" style="color: #ffffff; text-decoration: none;">FAQs</a>
       </nav>
@@ -493,5 +492,19 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 })();
 </script>
 
+<script>
+// Menus: dropdowns open on hover, click or keyboard; Escape or a click elsewhere closes them.
+(function () {
+  var dds = [].slice.call(document.querySelectorAll('.sg-dd'));
+  function close(except) { dds.forEach(function (d) { if (d !== except) { d.classList.remove('is-open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
+  dds.forEach(function (d) {
+    var b = d.querySelector('button');
+    b.addEventListener('click', function (e) { e.stopPropagation(); var open = !d.classList.contains('is-open'); close(d); d.classList.toggle('is-open', open); b.setAttribute('aria-expanded', open); });
+    d.addEventListener('focusout', function (e) { if (!d.contains(e.relatedTarget)) { d.classList.remove('is-open'); b.setAttribute('aria-expanded', 'false'); } });
+  });
+  document.addEventListener('click', function () { close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); var m = document.querySelector('.sg-menu[open]'); if (m) m.removeAttribute('open'); } });
+})();
+</script>
 </body>
 </html>
