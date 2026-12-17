@@ -13,47 +13,6 @@
 <meta name="theme-color" content="#0e4c9c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;display=swap">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="canonical" href="https://www.storageguys.co.za/">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "SelfStorage",
- "@id": "https://www.storageguys.co.za/#business",
- "name": "Storage Guys",
- "url": "https://www.storageguys.co.za/",
- "telephone": "+27653458145",
- "email": "info@storageguys.co.za",
- "priceRange": "R745 to R1,950 a month",
- "address": {
-  "@type": "PostalAddress",
-  "streetAddress": "John van Niekerk Street",
-  "addressLocality": "Atlantis",
-  "addressRegion": "Western Cape",
-  "addressCountry": "ZA"
- },
- "areaServed": {
-  "@type": "City",
-  "name": "Cape Town"
- },
- "openingHoursSpecification": [
-  {
-   "@type": "OpeningHoursSpecification",
-   "dayOfWeek": [
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday"
-   ],
-   "opens": "08:00",
-   "closes": "17:00"
-  }
- ],
- "sameAs": [
-  "https://www.facebook.com/StorageGuys",
-  "https://www.instagram.com/storageguys/"
- ]
-}</script>
 <style>
 html { scroll-behavior: smooth; }
 body { margin: 0; }
@@ -68,35 +27,24 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 <div style="width: 100%; background: #ffffff; color: #172238; font-family: 'Bricolage Grotesque', system-ui, sans-serif; line-height: 1.5;">
 
   <!-- Header -->
-  <a class="sg-skip" href="#main">Skip to content</a>
-  <header class="sg-header">
-    <div class="sg-wrap sg-header__in">
-      <a class="sg-logo" href="./"><img src="assets/images/storage-guys-logo.png" alt="Storage Guys, storage without the stress" width="146" height="44"></a>
-      <nav class="sg-nav" aria-label="Main">
-        <a href="storage-pricing-cape-town/">Sizes and prices</a>
-        <div class="sg-dd"><button type="button" aria-expanded="false" aria-controls="dd-storage">Storage<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="sg-dd__panel" id="dd-storage"><a href="self-storage-units-cape-town/">Self storage units<small>Spare Rooms, Medium and Large Units</small></a><a href="vehicle-boat-storage/">Vehicle and boat storage<small>Cars, boats, caravans and trailers</small></a><a href="warehousing-for-businesses-cape-town/">Business warehousing<small>Stock, equipment and archives</small></a></div></div>
-        <div class="sg-dd"><button type="button" aria-expanded="false" aria-controls="dd-about">About<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="sg-dd__panel" id="dd-about"><a href="about-us/">About us<small>Who we are and how we work</small></a><a href="about-us/storage-cape-town-faq/">FAQs<small>Prices, sizes, collection and access</small></a><a href="price-guarantee/">Price guarantee<small>Our price-match terms</small></a><a href="rental-agreement/">Rental agreement<small>The rental agreement and terms</small></a></div></div>
-        <a href="contact-us/">Contact</a>
+  <header style="background: #0e4c9c; color: #ffffff;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); height: clamp(64px, 6vw, 84px); display: flex; align-items: center; gap: 12px;">
+      <a href="#top" style="display: block; flex: none;"><img src="assets/images/storage-guys-logo.png" alt="Storage Guys, storage without the stress" style="height: clamp(34px, 3.2vw, 44px); width: auto; display: block;"></a>
+      <nav aria-label="Main" style="width: clamp(0px, calc((100vw - 1000px) * 10), 620px); margin-left: clamp(0px, calc((100vw - 1000px) * 10), 16px); height: 44px; overflow: hidden; display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 600; white-space: nowrap;">
+        <a href="#sizes" style="color: #ffffff; text-decoration: none;">Sizes and prices</a>
+        <a href="#collection" style="color: #ffffff; text-decoration: none;">Free collection</a>
+        <a href="#security" style="color: #ffffff; text-decoration: none;">Security</a>
+        <a href="#reviews" style="color: #ffffff; text-decoration: none;">Reviews</a>
+        <a href="#faq" style="color: #ffffff; text-decoration: none;">FAQs</a>
       </nav>
-      <div class="sg-actions">
-        <a class="sg-wa" href="https://wa.me/27653458145"><svg width="23" height="23" viewBox="-6.5 -6.5 37 37" aria-hidden="true" style="flex: none;"><circle cx="12" cy="12" r="18.5" fill="#25D366"></circle><path fill="#ffffff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>WhatsApp</a>
-        <a class="sg-call" href="tel:+27653458145" aria-label="Call Storage Guys on 065 345 8145"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a>
-        <details class="sg-menu">
-          <summary aria-label="Menu"><svg class="sg-menu__open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="sg-menu__close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></summary>
-          <nav class="sg-menu__panel" aria-label="Main">
-            <a href="./" aria-current="page">Home</a>
-            <a href="storage-pricing-cape-town/">Sizes and prices</a>
-            <p>Storage</p><a href="self-storage-units-cape-town/">Self storage units</a><a href="vehicle-boat-storage/">Vehicle and boat storage</a><a href="warehousing-for-businesses-cape-town/">Business warehousing</a>
-            <p>About</p><a href="about-us/">About us</a><a href="about-us/storage-cape-town-faq/">FAQs</a><a href="price-guarantee/">Price guarantee</a><a href="rental-agreement/">Rental agreement</a>
-            <a href="contact-us/">Contact us</a>
-          </nav>
-        </details>
+      <div style="margin-left: auto; display: flex; gap: 10px; align-items: center;">
+        <a href="https://wa.me/27653458145" style="height: 44px; padding: 0 14px; border-radius: 999px; background: #ffffff; color: #0e4c9c; display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 15px; text-decoration: none;"><svg width="23" height="23" viewBox="-6.5 -6.5 37 37" aria-hidden="true" style="flex: none;"><circle cx="12" cy="12" r="18.5" fill="#25D366"></circle><path fill="#ffffff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>WhatsApp</a>
+        <a href="tel:+27653458145" aria-label="Call Storage Guys on 065 345 8145" style="width: 44px; height: 44px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.7); color: #ffffff; display: inline-flex; align-items: center; justify-content: center;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a>
       </div>
     </div>
   </header>
 
   <!-- Hero: photo first (category language), then the lead form -->
-  <main id="main">
   <section id="top" style="background: #0e4c9c; color: #ffffff;">
     <div style="max-width: 1280px; margin: 0 auto; padding: clamp(12px, 2vw, 32px) clamp(16px, 4vw, 56px) clamp(32px, 4vw, 64px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 500px), 1fr)); gap: clamp(20px, 3.5vw, 56px); align-items: stretch;">
       <figure style="margin: 0; position: relative; min-height: clamp(270px, 42vw, 620px); border-radius: 24px; overflow: hidden; background: #2a63b1;">
@@ -222,7 +170,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
       </div>
       <div style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border: 1.5px solid #c9d6ea; border-radius: 18px; padding: 18px 20px;">
         <span style="flex: none; margin-top: 2px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e4c9c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="#0e4c9c"></circle></svg></span>
-        <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #172238;"><strong>Every price includes VAT, with no surprises.</strong> Find a cheaper like-for-like quote and we'll match it. <a href="storage-pricing-cape-town/" style="color: #0e4c9c; font-weight: 700;">Compare all sizes and prices</a></p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #172238;"><strong>Every price includes VAT, with no surprises.</strong> Find a cheaper like-for-like quote and we'll match it.</p>
       </div>
     </div>
   </section>
@@ -309,40 +257,34 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
           <p style="margin: 8px 0 0; font-size: 16px; color: #4a5670;">Our warehouse is in a secure industrial park in Atlantis, with 24-hour surveillance, electric fencing and armed response. Because we collect, you never have to drive out to us.</p>
         </div>
       </div>
-      <p style="margin: 0; font-size: 18px;"><a href="about-us/storage-cape-town-faq/" style="color: #0e4c9c; font-weight: 700;">See all storage FAQs</a></p>
     </div>
   </section>
 
-  </main>
-
   <!-- Footer -->
-  <footer class="sg-footer">
-    <div class="sg-wrap sg-footer__grid">
-      <div class="sg-footer__col sg-footer__brand">
-        <img src="assets/images/storage-guys-logo.png" alt="Storage Guys" width="146" height="44">
-        <span>Hands-on storage, collected from your door.</span>
-        <div class="sg-social"><a href="https://www.facebook.com/StorageGuys" aria-label="Storage Guys on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2.2C16.6 2.1 15.4 2 14.1 2 11.3 2 9.6 3.7 9.6 6.6v1.9H6.8v3.4h2.8V22H14V11.9h2.8l.4-3.4H14Z"/></svg></a><a href="https://www.instagram.com/storageguys/" aria-label="Storage Guys on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+  <footer style="background: #0e4c9c; color: #ffffff;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 48px clamp(16px, 4vw, 56px) 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; font-size: 15px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <img src="assets/images/storage-guys-logo.png" alt="Storage Guys" style="height: 44px; width: auto; align-self: flex-start;">
+        <span style="color: #dbe6f6;">Hands-on storage, collected from your door.</span>
       </div>
-      <div class="sg-footer__col">
-        <strong>Storage</strong>
-        <a href="storage-pricing-cape-town/">Sizes and prices</a><a href="self-storage-units-cape-town/">Self storage units</a><a href="vehicle-boat-storage/">Vehicle and boat storage</a><a href="warehousing-for-businesses-cape-town/">Business warehousing</a>
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <strong style="font-size: 17px; color: #f2ea1a;">Storage</strong>
+        <a href="#sizes" style="color: #ffffff; text-decoration: none;">The Spare Room</a><a href="#sizes" style="color: #ffffff; text-decoration: none;">Medium and Large Units</a><a href="#sizes" style="color: #ffffff; text-decoration: none;">Warehouse Bays</a>
       </div>
-      <div class="sg-footer__col">
-        <strong>Help</strong>
-        <a href="about-us/storage-cape-town-faq/">FAQs</a><a href="about-us/">About us</a><a href="price-guarantee/">Price guarantee</a><a href="rental-agreement/">Rental agreement</a><a href="https://www.storageguys.co.za/wp-content/uploads/2023/03/SG-2023-Ts-and-Cs.pdf">Terms and conditions (PDF)</a>
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <strong style="font-size: 17px; color: #f2ea1a;">Help</strong>
+        <a href="#faq" style="color: #ffffff; text-decoration: none;">FAQs</a><a href="#faq" style="color: #ffffff; text-decoration: none;">Price guarantee</a><a href="#faq" style="color: #ffffff; text-decoration: none;">Rental agreement</a>
       </div>
-      <div class="sg-footer__col">
-        <strong>Talk to us</strong>
-        <a href="tel:+27653458145">065 345 8145</a><a href="https://wa.me/27653458145">WhatsApp</a><a href="mailto:info@storageguys.co.za">info@storageguys.co.za</a>
-        <span>Mon to Fri, 8:00 to 17:00<br>Weekends by appointment</span>
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <strong style="font-size: 17px; color: #f2ea1a;">Talk to us</strong>
+        <a href="tel:+27653458145" style="color: #ffffff; text-decoration: none;">065 345 8145</a><a href="https://wa.me/27653458145" style="color: #ffffff; text-decoration: none;">WhatsApp</a><span>Mon to Fri, 8:00 to 17:00</span>
       </div>
-      <div class="sg-footer__map">
+      <div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 10px;">
         <strong style="font-size: 17px; color: #f2ea1a;">Find us</strong>
-        <address>John van Niekerk Street, Atlantis, Cape Town</address>
-        <iframe title="Storage Guys on Google Maps" src="https://www.google.com/maps?q=Storage+Guys,+Atlantis,+Cape+Town&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe title="Storage Guys on Google Maps" src="https://www.google.com/maps?q=Storage+Guys,+Atlantis,+Cape+Town&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width: min(100%, 480px); height: 220px; border: 0; border-radius: 14px; display: block; background: #2a63b1;"></iframe>
       </div>
     </div>
-    <div class="sg-wrap sg-footer__base"><span>© Storage Guys. Storage without the stress.</span><a href="contact-us/">Contact us</a></div>
+    <div style="max-width: 1280px; margin: 0 auto; padding: 16px clamp(16px, 4vw, 56px) 28px; border-top: 1px solid rgba(255,255,255,0.22); font-size: 14px; color: #dbe6f6;">© Storage Guys. Storage without the stress.</div>
   </footer>
 
   <!-- Phones only: WhatsApp and Call stay on screen while scrolling -->
@@ -448,19 +390,5 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 })();
 </script>
 
-<script>
-// Menus: dropdowns open on hover, click or keyboard; Escape or a click elsewhere closes them.
-(function () {
-  var dds = [].slice.call(document.querySelectorAll('.sg-dd'));
-  function close(except) { dds.forEach(function (d) { if (d !== except) { d.classList.remove('is-open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
-  dds.forEach(function (d) {
-    var b = d.querySelector('button');
-    b.addEventListener('click', function (e) { e.stopPropagation(); var open = !d.classList.contains('is-open'); close(d); d.classList.toggle('is-open', open); b.setAttribute('aria-expanded', open); });
-    d.addEventListener('focusout', function (e) { if (!d.contains(e.relatedTarget)) { d.classList.remove('is-open'); b.setAttribute('aria-expanded', 'false'); } });
-  });
-  document.addEventListener('click', function () { close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); var m = document.querySelector('.sg-menu[open]'); if (m) m.removeAttribute('open'); } });
-})();
-</script>
 </body>
 </html>

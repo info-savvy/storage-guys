@@ -4,32 +4,6 @@ The new storageguys.co.za homepage, built from the approved design. It is one st
 
 - **One responsive page.** `index.html` is both the mobile and the desktop design: the layout adjusts to the screen width. Open it on a phone and on a laptop to see both.
 - **Images** are in `assets/images/`. Fonts load from Google Fonts (Bricolage Grotesque).
-- **Shared styles** for the header, menus, footer and inner pages are in `assets/css/site.css`.
-
-## Pages
-
-Each page keeps the URL it has on the current site, so existing Google rankings carry over.
-
-| Page | Path | Status |
-|---|---|---|
-| Home | `/` | Done |
-| Sizes and prices | `/storage-pricing-cape-town/` | Done |
-| FAQs | `/about-us/storage-cape-town-faq/` | Done |
-| Self storage units | `/self-storage-units-cape-town/` | Coming next |
-| Vehicle and boat storage | `/vehicle-boat-storage/` | Coming next |
-| Business warehousing | `/warehousing-for-businesses-cape-town/` | Coming next |
-| About us | `/about-us/` | Coming next |
-| Price guarantee | `/price-guarantee/` | Coming next |
-| Rental agreement | `/rental-agreement/` | Coming next |
-| Contact us | `/contact-us/` | Coming next |
-
-Menu links to pages that aren't built yet open `404.html`, which says the page is being redesigned.
-
-## SEO built in
-
-- Titles, meta descriptions and canonical links pointing at the live storageguys.co.za URLs.
-- Schema: `SelfStorage` business details on every page, an `OfferCatalog` of unit prices on the prices page, `FAQPage` on the FAQ page, and breadcrumbs on inner pages.
-- Keyword-led headings, chosen from SE Ranking data, for example "Storage prices in Cape Town" and "What size storage unit do I need?".
 
 ## Preview it on GitHub Pages
 
