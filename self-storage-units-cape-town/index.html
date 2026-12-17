@@ -493,5 +493,19 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 })();
 </script>
 
+<script>
+// Menus: dropdowns open on hover, click or keyboard; Escape or a click elsewhere closes them.
+(function () {
+  var dds = [].slice.call(document.querySelectorAll('.sg-dd'));
+  function close(except) { dds.forEach(function (d) { if (d !== except) { d.classList.remove('is-open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
+  dds.forEach(function (d) {
+    var b = d.querySelector('button');
+    b.addEventListener('click', function (e) { e.stopPropagation(); var open = !d.classList.contains('is-open'); close(d); d.classList.toggle('is-open', open); b.setAttribute('aria-expanded', open); });
+    d.addEventListener('focusout', function (e) { if (!d.contains(e.relatedTarget)) { d.classList.remove('is-open'); b.setAttribute('aria-expanded', 'false'); } });
+  });
+  document.addEventListener('click', function () { close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); var m = document.querySelector('.sg-menu[open]'); if (m) m.removeAttribute('open'); } });
+})();
+</script>
 </body>
 </html>
