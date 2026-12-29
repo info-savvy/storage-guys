@@ -185,3 +185,19 @@
 article > span[style*="position: absolute"] { transition: opacity .2s, visibility .2s; }
 .sg-gal-card--photo > span[style*="position: absolute"] { opacity: 0; visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { article > span[style*="position: absolute"] { transition: none; } }
+
+/* Legal pages: price guarantee, terms and conditions */
+.sg-legal { display: grid; gap: 28px; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 1060px) { .sg-legal { grid-template-columns: minmax(0, 1fr) 320px; } .sg-legal__aside { position: sticky; top: 24px; } }
+.sg-legal__card { background: #ffffff; border-radius: 22px; padding: clamp(22px, 3vw, 40px); display: flex; flex-direction: column; gap: 30px; }
+.sg-legal__card h2 { margin: 0 0 12px; color: var(--blue); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.1; font-weight: 750; font-variation-settings: 'wdth' 85; }
+.sg-legal__card p { margin: 0 0 10px; font-size: 17px; line-height: 1.6; color: #172238; max-width: 70ch; }
+.sg-legal__card ul, .sg-legal__card ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: 17px; line-height: 1.55; color: #172238; max-width: 70ch; }
+.sg-legal__card li::marker { color: var(--blue); font-weight: 700; }
+.sg-legal__card a { color: var(--blue); font-weight: 700; }
+.sg-legal__card section + section { border-top: 1px solid #dde5f0; padding-top: 26px; }
+.sg-legal__note { background: #fffbd1; border-radius: 12px; padding: 12px 16px; font-size: 15px; line-height: 1.5; margin: 0; }
+.sg-legal__aside .sg-legal__card { gap: 14px; }
+.sg-legal__aside h2 { font-size: 20px; color: #172238; margin: 0; }
+.sg-legal__aside p { font-size: 15px; color: var(--muted); margin: 0; }
+.sg-legal__btn { height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 750; font-size: 16px; text-decoration: none; }
