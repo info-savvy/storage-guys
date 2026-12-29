@@ -25,6 +25,8 @@
       Array.prototype.forEach.call(dots.children, function (d, k) { d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
       text.textContent = fine.matches ? 'Click to view photos →' : 'Swipe for photos →';
       text.disabled = !fine.matches;
+      // Badges on the card ("Most booked") show on the diagram only, on every screen size
+      var card = wrap.closest('article'); if (card) card.classList.toggle('sg-gal-card--photo', i > 0);
       var photo = fine.matches && i > 0;
       text.hidden = photo; arrows.hidden = !photo; fwd.disabled = i === n - 1;
       track.setAttribute('aria-label', name + ': diagram, then photos. ' + (fine.matches ? 'Use the dots or arrows below to see more.' : 'Swipe to see more.'));

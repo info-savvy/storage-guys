@@ -180,3 +180,8 @@
 .sg-gal__arrow:disabled { color: #c9d6ea; cursor: default; }
 .sg-gal__arrow:focus-visible { outline: 3px solid #f2ea1a; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .sg-gal__dot { transition: none; } }
+
+/* Card badges ("Most booked") hide while a photo is showing */
+article > span[style*="position: absolute"] { transition: opacity .2s, visibility .2s; }
+.sg-gal-card--photo > span[style*="position: absolute"] { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { article > span[style*="position: absolute"] { transition: none; } }
