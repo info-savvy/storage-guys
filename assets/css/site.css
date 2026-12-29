@@ -151,3 +151,13 @@
   .sg-wa-pill { width: 44px; padding: 0 !important; justify-content: center; }
   .sg-wa-label { display: none; }
 }
+
+/* Header Book now button; on phones the call button moves to the bottom bar only */
+.sg-book:hover { background: #fff36b !important; }
+@media (max-width: 520px) {
+  .sg-hdr-call { display: none !important; }
+}
+@media (max-width: 389px) {
+  .sg-book { padding: 0 13px !important; }
+  .sg-book svg { display: none; }
+}
