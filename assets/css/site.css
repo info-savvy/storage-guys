@@ -219,8 +219,13 @@ article > span[style*="position: absolute"] { transition: opacity .2s, visibilit
 .sg-mnav nav { display: flex; flex-direction: column; }
 .sg-mnav__link { display: block; padding: 13px 4px; color: #0e4c9c; font-weight: 750; font-size: 18px; text-decoration: none; border-bottom: 1px solid #e3eaf4; }
 .sg-mnav__link[aria-current="page"] { box-shadow: inset 4px 0 0 #f2ea1a; padding-left: 14px; }
-.sg-mnav__group { border-bottom: 1px solid #e3eaf4; padding: 13px 4px 6px; }
-.sg-mnav__label { margin: 0 0 2px; font-size: 18px; font-weight: 750; color: #172238; }
+.sg-mnav__group { border-bottom: 1px solid #e3eaf4; }
+.sg-mnav__label { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 13px 4px; margin: 0; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 750; color: #0e4c9c; cursor: pointer; text-align: left; }
+.sg-mnav__label svg { transition: transform .15s; }
+.sg-mnav__label[aria-expanded="true"] svg { transform: rotate(180deg); }
+.sg-mnav__sub { padding: 0 0 8px; }
+.sg-mnav__sub[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .sg-mnav__label svg { transition: none; } }
 .sg-mnav__link--sub { font-size: 16px; font-weight: 650; padding: 9px 4px 9px 14px; border-bottom: 0; }
 .sg-mnav__link--sub[aria-current="page"] { padding-left: 18px; }
 .sg-mnav__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
